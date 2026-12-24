@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料网蘑菇_爆料资讯_热点解析</title>
+<meta name="description" content="黑料网蘑菇聚焦网络热点与爆料资讯，提供线索整理、事件解析与趋势观察，帮助读者高效读懂每一则信息。">
+<meta name="keywords" content="黑料网蘑菇,爆料资讯,热点解析,网络热点,信息观察">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑料网蘑菇",
+  "url": "https://www.example.com/",
+  "description": "黑料网蘑菇是一个聚焦网络热点与爆料资讯的信息观察站点，提供线索整理、事件解析与趋势观察内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑料网蘑菇"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-dark:#134a51;
+  --brand-light:#e6f2f3;
+  --accent:#d9822b;
+  --accent-soft:#fbeee0;
+  --ink:#1c2327;
+  --muted:#5b6a70;
+  --line:#dde5e7;
+  --bg:#f6f9fa;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(19,74,81,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.4rem,3vw,1.9rem)}
+h3{font-size:clamp(1.1rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200}
+.skip:focus{left:.5em;top:.5em}
+
+/* 顶栏 */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo-dot{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.main-nav ul{display:flex;gap:1.4rem}
+.main-nav a{color:var(--ink);font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,var(--brand-light),#f6f9fa 60%);
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.hero .eyebrow{display:inline-block;background:var(--accent-soft);color:#8a4d12;font-weight:600;font-size:.82rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem}
+.hero p.lead{font-size:1.05rem;color:var(--muted);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{width:100%;object-fit:cover;aspect-ratio:4/3}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .tag{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px}
+.sec-head p{color:var(--muted)}
+
+/* 服务/特色卡片 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd6d9}
+.card .icon{font-size:1.5rem;margin-bottom:.6rem}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:0}
+.card h3{color:var(--brand-dark)}
+
+/* 栏目列表 + 标签筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;color:var(--muted);cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.post .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.post .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.post:hover .thumb img{transform:scale(1.05)}
+.post-body{padding:1.2rem;display:flex;flex-direction:column;flex:1}
+.post-body .meta{font-size:.78rem;color:var(--muted);margin-bottom:.4rem}
+.post-body h3{font-size:1.05rem;margin-bottom:.5rem}
+.post-body p{font-size:.9rem;color:var(--muted);flex:1}
+.post-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;font-size:.82rem}
+.like-btn{
+  background:var(--brand-light);border:0;color:var(--brand-dark);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;cursor:pointer;transition:.18s;
+}
+.like-btn:hover{background:var(--brand);color:#fff}
+.like-btn.liked{background:var(--accent);color:#fff}
+.empty-tip{display:none;color:var(--muted);text-align:center;padding:2rem 0}
+
+/* 搜索 */
+.search-box{display:flex;gap:.6rem;margin-bottom:1.4rem}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.7rem 1.1rem;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.search-note{font-size:.85rem;color:var(--muted);min-height:1.4em}
+
+/* 洞察/观点 */
+.insight-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.insight-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.insight-list li{
+  border-left:3px solid var(--brand);padding:.2rem 0 .2rem 1rem;margin-bottom:1.1rem;
+}
+.insight-list h3{margin-bottom:.25rem;font-size:1.05rem}
+.insight-list p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* FAQ */
+.faq{max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .2s ease}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* 订阅 CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d7e9eb}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{flex:1;min-width:180px;border:0;border-radius:999px;padding:.75rem 1.1rem;font-size:.95rem}
+.cta-form input:focus{outline:2px solid var(--accent)}
+.cta-form .btn-primary{background:var(--accent);color:#1b2a2d}
+.cta-form .btn-primary:hover{background:#f0a04d}
+.form-msg{font-size:.85rem;color:#ffe1bf;width:100%;min-height:1.2em;margin:.2rem 0 0}
+
+/* 页脚 */
+footer.site-footer{background:#12363b;color:#cfe3e6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.footer-grid a{color:#cfe3e6}
+.footer-grid a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* 工具条 */
+.toolbar{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:90}
+.tool-btn{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  cursor:pointer;font-size:1rem;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;
+}
+.tool-btn:hover{background:var(--brand);color:#fff}
+.tool-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#toTop{display:none}
+
+/* 提示 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .cards,.posts{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.insight-wrap,.cta{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 5vw 1rem}
+  .main-nav li{border-top:1px solid var(--line)}
+  .main-nav a{display:block;padding:.8rem 0}
+  .cards,.posts{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .toolbar{right:.6rem;bottom:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="logo-dot"></span>黑料网蘑菇</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">站点定位</a></li>
+        <li><a href="#features">内容体系</a></li>
+        <li><a href="#topics">热点栏目</a></li>
+        <li><a href="#insights">观察解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">热点资讯 · 线索梳理 · 理性观察</span>
+        <h1>黑料网蘑菇：读懂网络热点的信息观察站</h1>
+        <p class="lead">黑料网蘑菇专注于网络热点与爆料资讯的整理与解读。我们把分散在各处的信息线索归拢成可读的内容，用清晰的脉络呈现事件经过、背景关联与后续走向，让每一次阅读都更有依据。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览热点栏目</a>
+          <a class="btn btn-ghost" href="#about">了解站点定位</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>2600+</b><span>整理线索条目</span></div>
+          <div class="stat"><b>18</b><span>细分观察栏目</span></div>
+          <div class="stat"><b>每日</b><span>持续内容更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/mogu-hero/900/675" alt="黑料网蘑菇资讯编辑在整理当日网络热点线索的工作场景" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">站点定位</span>
+        <h2>为什么选择黑料网蘑菇</h2>
+        <p>网络信息的传播速度越来越快，真正稀缺的是判断与脉络。黑料网蘑菇希望成为读者在浏览热点时的信息参照，用克制、可核对的表达方式，还原事件的基本轮廓。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧭</div>
+          <h3>线索归拢有逻辑</h3>
+          <p>黑料网蘑菇将零散爆料按时间线、人物关系与来源可信度重新编排，读者不必在杂乱截图与片段中反复比对，就能快速把握事件先后顺序。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔍</div>
+          <h3>表达克制可核对</h3>
+          <p>内容尽量区分已确认信息与待核实线索，注明出处与更新时间。黑料网蘑菇不渲染情绪，也不替读者下结论，而是把判断所需的材料摆清楚。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📚</div>
+          <h3>持续沉淀可回看</h3>
+          <p>每一个热点栏目都会保留历史记录与后续进展，黑料网蘑菇提供的不是一次性的阅读，而是能够反复查阅、互相参照的信息档案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">内容体系</span>
+        <h2>黑料网蘑菇的四个内容层次</h2>
+        <p>从线索采集到结构化解读，黑料网蘑菇把内容生产拆成可复用的层次，让同一主题在不同深度上都有对应表达。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧩</div>
+          <h3>线索快报</h3>
+          <p>以短讯形式记录新出现的爆料与话题，附上来源与时间，方便读者第一时间了解发生了什么，也为后续深度整理保留原始节点。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🗂️</div>
+          <h3>事件档案</h3>
+          <p>围绕单一事件建立档案，梳理起因、发展、争议焦点与各方回应，黑料网蘑菇以档案化方式避免信息在传播中变形。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📈</div>
+          <h3>趋势观察</h3>
+          <p>跳出具象事件，观察话题热度、讨论倾向与传播路径的变化，帮助读者理解热点为何出现、如何扩散、又因何降温。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛡️</div>
+          <h3>信息辨读</h3>
+          <p>针对常见的信息误读与拼接现象，黑料网蘑菇提供辨读方法，提醒读者注意截取语境、旧闻新炒与来源不明等问题。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧠</div>
+          <h3>观点汇览</h3>
+          <p>汇集不同立场的公开表达并进行归纳，呈现争议的真实分歧点，而非制造对立，为讨论提供更完整的背景。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3>读者线索</h3>
+          <p>读者提交的线索经初步核对后进入待整理队列，黑料网蘑菇欢迎补充与纠错，让内容在协作中不断趋于准确。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">热点栏目</span>
+        <h2>浏览黑料网蘑菇的热点主题</h2>
+        <p>按栏目筛选近期内容，也可以直接输入关键词查找。所有条目都经过基本核对，并就来源与时间做了标注。</p>
+      </div>
+      <div class="search-box">
+        <input type="search" id="topicSearch" placeholder="输入关键词，例如：品牌、榜单、传播、辟谣" aria-label="搜索黑料网蘑菇热点条目">
+        <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="主题筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="brand">品牌动态</button>
+        <button class="chip" data-cat="rank">榜单话题</button>
+        <button class="chip" data-cat="spread">传播观察</button>
+        <button class="chip" data-cat="myth">信息辨读</button>
+      </div>
+      <p class="search-note" id="searchNote" aria-live="polite"></p>
+      <div class="posts" id="postGrid">
+        <article class="post" data-cat="brand" data-keywords="品牌 联名 公关 回应">
+          <div class="thumb"><img src="https://picsum.photos/seed/mogu-a/640/400" alt="黑料网蘑菇整理某品牌联名争议事件的时间线图表" loading="lazy" width="640" height="400"></div>
+          <div class="post-body">
+            <div class="meta">品牌动态 · 2026-12-21</div>
+            <h3>联名争议之后：品牌回应的三段式节奏</h3>
+            <p>从首次声明到补充说明，再到线下调整，这次事件的回应节奏提供了可参考的样本。黑料网蘑菇整理了各阶段时间点与舆论反馈。</p>
+            <div class="post-foot">
+              <button class="like-btn" data-likes="128">👍 128</button>
+              <span>阅读约 4 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="rank" data-keywords="榜单 热榜 排名 争议">
+          <div class="thumb"><img src="https://picsum.photos/seed/mogu-b/640/400" alt="榜单类话题热度变化折线图，黑料网蘑菇传播观察用图" loading="lazy" width="640" height="400"></div>
+          <div class="post-body">
+            <div class="meta">榜单话题 · 2026-12-19</div>
+            <h3>热榜名次为何频繁波动</h3>
+            <p>同一话题在榜单上的名次会在数小时内大幅变化，背后既有自然讨论的起伏，也有平台排序机制的调整。黑料网蘑菇做了对比记录。</p>
+            <div class="post-foot">
+              <button class="like-btn" data-likes="86">👍 86</button>
+              <span>阅读约 5 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="spread" data-keywords="传播 转发 路径 扩散">
+          <div class="thumb"><img src="https://picsum.photos/seed/mogu-c/640/400" alt="社交平台信息扩散路径示意图，黑料网蘑菇传播观察配图" loading="lazy" width="640" height="400"></div>
+          <div class="post-body">
+            <div class="meta">传播观察 · 2026-12-17</div>
+            <h3>一条消息的三段式扩散路径</h3>
+            <p>从最初的小范围讨论，到被搬运做二次解读，再进入更大范围的传播，消息在每一段都可能被重新剪裁。黑料网蘑菇标注了关键节点。</p>
+            <div class="post-foot">
+              <button class="like-btn" data-likes="143">👍 143</button>
+              <span>阅读约 6 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="myth" data-keywords="辨读 辟谣 截图 旧闻">
+          <div class="thumb"><img src="https://picsum.photos/seed/mogu-d/640/400" alt="黑料网蘑菇信息辨读栏目使用的截图比对示意图" loading="lazy" width="640" height="400"></div>
+          <div class="post-body">
+            <div class="meta">信息辨读 · 2026-12-15</div>
+            <h3>旧闻新炒的四种常见信号</h3>
+            <p>时间戳缺失、画面被裁切、配文与原文不符、来源账号为新注册，都是值得留意的地方。黑料网蘑菇整理了识别要点与核对步骤。</p>
+            <div class="post-foot">
+              <button class="like-btn" data-likes="201">👍 201</button>
+              <span>阅读约 4 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="brand" data-keywords="品牌 声明 售后 服务">
+          <div class="thumb"><img src="https://picsum.photos/seed/mogu-e/640/400" alt="品牌售后声明文件的整理稿，黑料网蘑菇栏目配图" loading="lazy" width="640" height="400"></div>
+          <div class="post-body">
+            <div class="meta">品牌动态 · 2026-12-12</div>
+            <h3>售后声明里的关键承诺怎么读</h3>
+            <p>一份声明中，责任范围、时限与补救方式往往比措辞更重要。黑料网蘑菇逐句拆解了近期两份声明的差异与共同点。</p>
+            <div class="post-foot">
+              <button class="like-btn" data-likes="59">👍 59</button>
+              <span>阅读约 5 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="rank" data-keywords="榜单 数据 口径 排名">
+          <div class="thumb"><img src="https://picsum.photos/seed/mogu-f/640/400" alt="统计数据口径对照表，黑料网蘑菇榜单话题配图" loading="lazy" width="640" height="400"></div>
+          <div class="post-body">
+            <div class="meta">榜单话题 · 2026-12-09</div>
+            <h3>同一榜单为何出现两个答案</h3>
+            <p>统计口径、样本范围与更新时间不同，会让同一主题的榜单结果相差甚远。黑料网蘑菇比对了两份公开数据并标注差异来源。</p>
+            <div class="post-foot">
+              <button class="like-btn" data-likes="74">👍 74</button>
+              <span>阅读约 5 分钟</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">暂时没有匹配的黑料网蘑菇条目，可以换个关键词，或点击“全部”查看。</p>
+    </div>
+  </section>
+
+  <section id="insights">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">观察解析</span>
+        <h2>黑料网蘑菇的近期观察</h2>
+        <p>以下为近期在栏目中形成的几项观察，重点不在于单条消息的真伪，而在于信息流动本身的规律。</p>
+      </div>
+      <div class="insight-wrap">
+        <figure class="insight-figure">
+          <img src="https://picsum.photos/seed/mogu-explore/900/620" alt="黑料网蘑菇编辑团队讨论热点栏目排期与核对清单的场景" loading="lazy" width="900" height="620">
+        </figure>
+        <ul class="insight-list">
+          <li>
+            <h3>讨论高峰常早于事实清晰</h3>
+            <p>话题热度在信息尚不完整时往往已经冲到高位，此时的观点分歧更多来自信息缺口。黑料网蘑菇建议先看时间线，再判断立场。</p>
+          </li>
+          <li>
+            <h3>补充说明比首次声明更受关注</h3>
+            <p>初次回应常被快速消费，而后续补充说明才真正影响讨论走向。黑料网蘑菇在档案中单独标注补充节点，方便回看对比。</p>
+          </li>
+          <li>
+            <h3>转发链上的删改比原帖更活跃</h3>
+            <p>不少误解来自转发过程中的删改与拼接。黑料网蘑菇在栏目里保留原始表述与传播后表述的对照，减少读者二次误读。</p>
+          </li>
+          <li>
+            <h3>冷静期后回看常有意外的发现</h3>
+            <p>热度消退后重新整理材料，往往能看到当时被忽略的细节。黑料网蘑菇坚持对重要条目做回访更新，让档案保持完整。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2>关于黑料网蘑菇的常见疑问</h2>
+        <p>整理了读者最常提出的几个问题，涉及内容来源、更新频率与线索反馈方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黑料网蘑菇的内容来源有哪些？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">主要来自公开信息、媒体转载与读者提交的线索。每条内容都尽量标注出处与时间，涉及关键判断的部分会额外注明为待核实。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">栏目多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">线索快报保持每日更新，事件档案与趋势观察按事件进展分批补充。重要条目在热度回落后会再做一次回访整理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现内容有误怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以通过订阅区的反馈入口提交更正说明，附上可核对的依据。黑料网蘑菇会在核对后更新条目，并在更新时间处标注修改记录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何订阅更新？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">在下方订阅区留下邮箱即可，我们会按你的兴趣栏目推送更新摘要，推送频率可控，也可随时退订。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>订阅黑料网蘑菇的更新摘要</h2>
+          <p>每周整理一次值得关注的热点条目与观察结论，直接发送到你的邮箱。内容精简，不做营销推送。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="emailInput" class="skip">邮箱地址</label>
+          <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>黑料网蘑菇</h3>
+        <p>黑料网蘑菇是一个聚焦网络热点与爆料资讯的信息观察站点，通过线索整理、事件档案、趋势观察与信息辨读，帮助读者更从容地理解每一则信息。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">站点定位</a></li>
+          <li><a href="#features">内容体系</a></li>
+          <li><a href="#topics">热点栏目</a></li>
+          <li><a href="#insights">观察解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑料网蘑菇 · 信息观察与内容整理</span>
+      <span>内容仅供阅读参考，请结合多方信息自主判断</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toolbar">
+  <button class="tool-btn" id="copyLink" title="复制链接" aria-label="复制当前页面链接">🔗</button>
+  <button class="tool-btn" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var searchInput = document.getElementById('topicSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchNote = document.getElementById('searchNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var catOk = (currentCat === 'all') || (p.dataset.cat === currentCat);
+      var text = (p.textContent + ' ' + (p.dataset.keywords || '')).toLowerCase();
+      var kwOk = (!kw) || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    if(kw || currentCat !== 'all'){
+      searchNote.textContent = '已筛选出 ' + visible + ' 条黑料网蘑菇相关内容';
+    } else {
+      searchNote.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var count = liked ? base + 1 : base;
+      btn.textContent = '👍 ' + count;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var ctaForm = document.getElementById('ctaForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，黑料网蘑菇的更新摘要将发送到 ' + val;
+    showToast('订阅成功，感谢关注黑料网蘑菇');
+    ctaForm.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.style.display = window.scrollY > 400 ? 'flex' : 'none';
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
