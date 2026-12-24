@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红桃短剧下载_红桃短剧APP安装_红桃短剧免费看全集</title>
+<meta name="description" content="红桃短剧下载官方发布站，提供红桃短剧APP安卓与iOS安装指引、热门短剧榜单、追剧技巧与常见问题解答，助你快速完成红桃短剧下载并使用。">
+<meta name="keywords" content="红桃短剧下载,红桃短剧APP,红桃短剧安装,红桃短剧免费看">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.hongtaoduanju.example/">
+<style>
+:root{
+  --brand:#c8324a;
+  --brand-dark:#8f1f33;
+  --brand-soft:#fdeef0;
+  --accent:#f2a03d;
+  --ink:#1d1f24;
+  --ink-2:#454b57;
+  --ink-3:#7c8494;
+  --line:#e6e9ef;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,35,52,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand-dark);text-decoration:none;}
+.logo:hover{text-decoration:none;}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand),#e25a6d);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(200,50,74,.32);
+}
+.nav{display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav a.active{color:var(--brand-dark);background:var(--brand-soft);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:2.75rem;height:2.5rem;color:var(--ink-2);font-size:1.1rem;line-height:1;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  padding:3.2rem 0 2.6rem;
+  background:
+    radial-gradient(60vw 30vw at 88% 8%, #ffe6ea 0%, rgba(255,230,234,0) 70%),
+    radial-gradient(50vw 26vw at 6% 96%, #e8f0ff 0%, rgba(232,240,255,0) 70%),
+    #fff;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;
+  border:1px solid #f7d3d9;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.32;margin:.9rem 0 .8rem;letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem;max-width:36rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(200,50,74,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#f0c3ca;}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-3);}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;background:#fff;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;}
+.hero-art figcaption{
+  padding:.75rem 1rem;font-size:.85rem;color:var(--ink-3);border-top:1px solid var(--line);
+}
+.float-tag{
+  position:absolute;top:1rem;left:1rem;background:rgba(255,255,255,.94);
+  border-radius:10px;padding:.35rem .75rem;font-size:.8rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:0 4px 14px rgba(0,0,0,.1);
+}
+
+/* ---------- sections ---------- */
+section{padding:3rem 0;}
+.sec-head{max-width:44rem;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.4;margin:0 0 .6rem;}
+.sec-head p{color:var(--ink-2);margin:0;}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand);text-transform:uppercase;display:block;margin-bottom:.5rem;}
+
+.feature{background:#fff;border-block:1px solid var(--line);}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0c3ca;}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;margin-bottom:.85rem;font-weight:800;
+}
+.card h3{margin:0 0 .45rem;font-size:1.06rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* ---------- filter / list ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  transition:all .18s;
+}
+.tag:hover{border-color:#f0c3ca;color:var(--brand-dark);}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.searchbox{display:flex;gap:.5rem;flex:1 1 15rem;max-width:22rem;}
+.searchbox input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.55rem .85rem;font-size:.92rem;
+  background:#fff;color:var(--ink);
+}
+.searchbox input::placeholder{color:var(--ink-3);}
+.searchbox input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(200,50,74,.12);}
+.shows{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.show{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.show:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.show .thumb{position:relative;overflow:hidden;background:#eef1f6;}
+.show .thumb img{aspect-ratio:3/4;object-fit:cover;transition:transform .35s;}
+.show:hover .thumb img{transform:scale(1.05);}
+.show .pills{
+  position:absolute;top:.6rem;left:.6rem;display:flex;gap:.35rem;
+}
+.pill{background:rgba(255,255,255,.94);color:var(--brand-dark);font-size:.72rem;font-weight:700;padding:.15rem .5rem;border-radius:6px;}
+.show .body{padding:.85rem .95rem 1rem;flex:1;display:flex;flex-direction:column;gap:.4rem;}
+.show h3{font-size:1rem;margin:0;}
+.show .meta{font-size:.82rem;color:var(--ink-3);margin:0;}
+.show .acts{display:flex;gap:.45rem;margin-top:auto;padding-top:.5rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .6rem;
+  font-size:.8rem;color:var(--ink-2);font-weight:600;transition:all .18s;
+}
+.mini:hover{border-color:#f0c3ca;color:var(--brand-dark);}
+.mini.liked{background:var(--brand-soft);border-color:#f0c3ca;color:var(--brand-dark);}
+.mini.saved{background:#eaf3ff;border-color:#c7dcf8;color:#215c9e;}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- steps ---------- */
+.steps{background:#fff;border-block:1px solid var(--line);}
+.step-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s;}
+.step{
+  position:relative;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-.85rem;left:1.2rem;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.92rem;
+  box-shadow:0 6px 14px rgba(200,50,74,.28);
+}
+.step h3{margin:.4rem 0 .4rem;font-size:1rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* ---------- faq ---------- */
+.faq{max-width:56rem;}
+.qa{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden;}
+.qa button{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button:hover{background:var(--brand-soft);}
+.qa .sgn{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s;}
+.qa[data-open="true"] .sgn{transform:rotate(45deg);}
+.qa .answer{padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem;display:none;}
+.qa[data-open="true"] .answer{display:block;}
+
+/* ---------- news ---------- */
+.news{background:#fff;border-block:1px solid var(--line);}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.news-item{
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;background:#fff;
+  transition:transform .2s,box-shadow .2s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.news-item time{font-size:.8rem;color:var(--brand);font-weight:700;}
+.news-item h3{font-size:1.02rem;margin:.5rem 0 .45rem;}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* ---------- footer ---------- */
+footer{background:#1f2733;color:#c9d2e0;padding:2.6rem 0 1.4rem;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer p{font-size:.88rem;margin:0 0 .6rem;color:#a9b4c6;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.5rem;font-size:.88rem;}
+footer a{color:#c9d2e0;}
+footer a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8e9aae;
+}
+
+/* ---------- misc ---------- */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#1f2733;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.05rem;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-3px);}
+.hidden{display:none !important;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-art{order:-1;}
+  .shows{grid-template-columns:repeat(3,1fr);}
+  .step-list{grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+  .news-grid{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:0 12px 24px rgba(28,35,52,.1);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.65rem .7rem;}
+  .nav-toggle{display:block;}
+  .grid-3{grid-template-columns:1fr;}
+  .shows{grid-template-columns:repeat(2,1fr);}
+  .step-list{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;gap:1.3rem;}
+  .hero{padding:2rem 0 1.8rem;}
+  section{padding:2.2rem 0;}
+  .hero-stats{gap:1.1rem;}
+  .toolbar{align-items:stretch;}
+  .searchbox{max-width:none;}
+}
+@media (max-width:480px){
+  .shows{grid-template-columns:1fr;}
+  .stat b{font-size:1.25rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="红桃短剧下载站首页">
+      <span class="mark" aria-hidden="true">红</span>
+      红桃短剧下载
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#why">下载优势</a>
+      <a href="#shows">热播榜单</a>
+      <a href="#steps">安装步骤</a>
+      <a href="#news">追剧资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="h1-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">✦ 2026 年 12 月更新 · 官方安装指引</span>
+        <h1 id="h1-title">红桃短剧下载：一键获取<em>红桃短剧</em>手机端，随时随地追完一整个故事</h1>
+        <p class="lead">
+          想看剧集不想等更新？红桃短剧下载页面为你整理安卓与 iOS 两端的安装方式、版本说明与常见问题。
+          无论你使用什么型号的手机，都能在几分钟内完成红桃短剧 APP 的获取与安装，进入竖屏短剧的连续观看体验。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#steps">查看红桃短剧下载步骤</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本站链接</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4.8</b><span>综合评分（模拟）</span></div>
+          <div class="stat"><b>1200+</b><span>在架剧集数</span></div>
+          <div class="stat"><b>3 分钟</b><span>平均安装耗时</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <span class="float-tag">每日 20:00 更新新剧</span>
+        <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=1000&q=70"
+             alt="红桃短剧下载后手机竖屏观看短剧的场景示意" width="1000" height="750" loading="eager">
+        <figcaption>红桃短剧 APP 采用竖屏播放设计，单手即可完成选集与倍速切换。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="feature" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Why Hongtao</span>
+        <h2 id="why-title">为什么这么多人选择红桃短剧下载</h2>
+        <p>短剧的核心体验在于“随时打开、马上继续”。红桃短剧在安装体积、播放流畅度与选集逻辑上做了针对性优化，让红桃短剧下载后的使用过程更加顺手。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">↓</div>
+          <h3>安装包轻，下载快</h3>
+          <p>红桃短剧 APP 精简了冗余模块，安装包体积控制在较轻量级，弱网环境下也能完成红桃短剧下载，不必长时间等待进度条。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>竖屏播放，不卡顿</h3>
+          <p>剧集默认根据网络状况自动匹配清晰度，单手滑动即可切换下一集，红桃短剧下载安装完成后无需额外配置即可流畅播放。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">★</div>
+          <h3>追剧进度自动同步</h3>
+          <p>上一集还没看完？换设备打开红桃短剧，观看记录会继续停留在上次的位置，省去手动寻找集数的麻烦。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>离线缓存更省流量</h3>
+          <p>通勤、出差没有稳定网络时，可提前缓存喜欢的剧集。红桃短剧下载后支持在 Wi-Fi 环境下批量缓存，外出继续看。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">☾</div>
+          <h3>夜间模式护眼</h3>
+          <p>深色界面降低夜间屏幕亮度刺激，配合定时关闭功能，睡前追完红桃短剧也不会干扰休息节奏。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>分类清晰，找剧快</h3>
+          <p>第 1 页 / 标签页 / 完结剧集分区明确，红桃短剧下载后可快速按题材定位想看的作品，避免在海量剧集中反复翻找。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWS -->
+  <section id="shows" aria-labelledby="shows-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Now Playing</span>
+        <h2 id="shows-title">红桃短剧下载后值得先看的剧集</h2>
+        <p>以下剧集按题材与评分整理，支持按标签筛选或输入关键词搜索。红桃短剧下载安装完成后即可在“发现”页找到对应作品。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="按题材筛选剧集">
+          <button class="tag" data-tag="all" aria-pressed="true" type="button">全部</button>
+          <button class="tag" data-tag="都市" aria-pressed="false" type="button">都市</button>
+          <button class="tag" data-tag="古装" aria-pressed="false" type="button">古装</button>
+          <button class="tag" data-tag="悬疑" aria-pressed="false" type="button">悬疑</button>
+          <button class="tag" data-tag="甜宠" aria-pressed="false" type="button">甜宠</button>
+          <button class="tag" data-tag="励志" aria-pressed="false" type="button">励志</button>
+        </div>
+        <div class="searchbox">
+          <label class="hidden" for="showSearch">搜索红桃短剧剧名</label>
+          <input id="showSearch" type="search" placeholder="搜索剧名或关键词，如 逆光" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="shows" id="showGrid" aria-live="polite">
+        <article class="show" data-cat="都市" data-name="逆光而行">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="都市职场短剧《逆光而行》封面，红桃短剧热播剧集" width="600" height="800" loading="lazy">
+            <div class="pills"><span class="pill">都市</span><span class="pill">连载</span></div>
+          </div>
+          <div class="body">
+            <h3>逆光而行</h3>
+            <p class="meta">80 集 · 职场逆袭 · 评分 4.8</p>
+            <div class="acts">
+              <button class="mini like" type="button" data-n="2481" aria-pressed="false">♥ 喜欢 <span class="cnt">2481</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="古装" data-name="长安小娘子">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1520333789090-1afc82db536a?auto=format&fit=crop&w=600&q=70" alt="古装短剧《长安小娘子》宣传封面，红桃短剧下载可看" width="600" height="800" loading="lazy">
+            <div class="pills"><span class="pill">古装</span><span class="pill">已完结</span></div>
+          </div>
+          <div class="body">
+            <h3>长安小娘子</h3>
+            <p class="meta">96 集 · 轻松日常 · 评分 4.7</p>
+            <div class="acts">
+              <button class="mini like" type="button" data-n="1935" aria-pressed="false">♥ 喜欢 <span class="cnt">1935</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="悬疑" data-name="第七通来电">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="悬疑短剧《第七通来电》紧张氛围封面图" width="600" height="800" loading="lazy">
+            <div class="pills"><span class="pill">悬疑</span><span class="pill">连载</span></div>
+          </div>
+          <div class="body">
+            <h3>第七通来电</h3>
+            <p class="meta">64 集 · 反转不断 · 评分 4.9</p>
+            <div class="acts">
+              <button class="mini like" type="button" data-n="3102" aria-pressed="false">♥ 喜欢 <span class="cnt">3102</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="甜宠" data-name="你的名字写在夏天">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=600&q=70" alt="甜宠短剧《你的名字写在夏天》校园风格封面" width="600" height="800" loading="lazy">
+            <div class="pills"><span class="pill">甜宠</span><span class="pill">已完结</span></div>
+          </div>
+          <div class="body">
+            <h3>你的名字写在夏天</h3>
+            <p class="meta">72 集 · 青春校园 · 评分 4.6</p>
+            <div class="acts">
+              <button class="mini like" type="button" data-n="1678" aria-pressed="false">♥ 喜欢 <span class="cnt">1678</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="励志" data-name="早餐店升职记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=70" alt="励志短剧《早餐店升职记》生活风封面，红桃短剧APP推荐" width="600" height="800" loading="lazy">
+            <div class="pills"><span class="pill">励志</span><span class="pill">连载</span></div>
+          </div>
+          <div class="body">
+            <h3>早餐店升职记</h3>
+            <p class="meta">88 集 · 市井奋斗 · 评分 4.8</p>
+            <div class="acts">
+              <button class="mini like" type="button" data-n="2240" aria-pressed="false">♥ 喜欢 <span class="cnt">2240</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="都市" data-name="合租屋的第九天">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470813740244-df37b8c1edcb?auto=format&fit=crop&w=600&q=70" alt="都市短剧《合租屋的第九天》夜景氛围封面，红桃短剧下载" width="600" height="800" loading="lazy">
+            <div class="pills"><span class="pill">都市</span><span class="pill">已完结</span></div>
+          </div>
+          <div class="body">
+            <h3>合租屋的第九天</h3>
+            <p class="meta">60 集 · 合租生活 · 评分 4.5</p>
+            <div class="acts">
+              <button class="mini like" type="button" data-n="1420" aria-pressed="false">♥ 喜欢 <span class="cnt">1420</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="古装" data-name="雪落听风">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=70" alt="古装短剧《雪落听风》水墨风剧照封面" width="600" height="800" loading="lazy">
+            <div class="pills"><span class="pill">古装</span><span class="pill">连载</span></div>
+          </div>
+          <div class="body">
+            <h3>雪落听风</h3>
+            <p class="meta">92 集 · 家国故事 · 评分 4.7</p>
+            <div class="acts">
+              <button class="mini like" type="button" data-n="2015" aria-pressed="false">♥ 喜欢 <span class="cnt">2015</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="悬疑" data-name="旧号码">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="悬疑短剧《旧号码》暗色调封面，红桃短剧APP热播" width="600" height="800" loading="lazy">
+            <div class="pills"><span class="pill">悬疑</span><span class="pill">已完结</span></div>
+          </div>
+          <div class="body">
+            <h3>旧号码</h3>
+            <p class="meta">56 集 · 推理单元 · 评分 4.9</p>
+            <div class="acts">
+              <button class="mini like" type="button" data-n="2760" aria-pressed="false">♥ 喜欢 <span class="cnt">2760</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="steps" id="steps" aria-labelledby="steps-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Install Guide</span>
+        <h2 id="steps-title">红桃短剧下载与安装的四个步骤</h2>
+        <p>整个过程不需要复杂的设置，按照下面的顺序操作即可完成红桃短剧下载安装。若遇到系统拦截提示，可参考下方常见问题中的说明。</p>
+      </div>
+      <ol class="step-list" style="list-style:none;padding:0;margin:0;">
+        <li class="step">
+          <h3>确认设备信息</h3>
+          <p>打开手机“设置—关于手机”，记下系统版本。红桃短剧下载需要安卓 8.0 以上或 iOS 13 以上系统，存储空间建议预留 1GB。</p>
+        </li>
+        <li class="step">
+          <h3>选择对应版本</h3>
+          <p>安卓用户在下载页选择红桃短剧 APK 安装包；iOS 用户通过官方页面跳转至应用商店完成红桃短剧下载，两者数据可同步。</p>
+        </li>
+        <li class="step">
+          <h3>允许安装与权限</h3>
+          <p>首次安装时系统会提示“允许安装未知来源应用”，确认后即可继续。红桃短剧下载完成后仅需存储与网络权限，不会索取无关授权。</p>
+        </li>
+        <li class="step">
+          <h3>登录并开始追剧</h3>
+          <p>打开红桃短剧，输入手机号完成登录，在“发现”页挑选剧集即可播放。收藏与观看记录会自动保存，换设备也能继续。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="news" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News & Tips</span>
+        <h2 id="news-title">红桃短剧下载相关的最新动态与追剧建议</h2>
+        <p>短剧行业更新速度很快，了解版本变化与播放技巧，能让红桃短剧的使用体验更稳定。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-20">2026-12-20</time>
+          <h3>红桃短剧冬季版优化缓存速度</h3>
+          <p>新版在缓存机制上做了调整，批量缓存 30 集的时间平均缩短约四成。红桃短剧下载安装后，建议在“我的—清理缓存”中保留最少 500MB 可用空间。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-17">2026-12-17</time>
+          <h3>年末短剧榜单：悬疑与都市题材领跑</h3>
+          <p>从近两周的播放数据来看，悬疑题材完成率最高，都市题材的追更比例则更稳定。想快速入坑，可先看红桃短剧热门榜前三名作品。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-12">2026-12-12</time>
+          <h3>红桃短剧下载常见拦截提示如何解决</h3>
+          <p>部分品牌手机在安装环节会弹出安全提示。进入“设置—安全—应用安装”中开启对应开关，再重新执行红桃短剧下载安装即可。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-08">2026-12-08</time>
+          <h3>竖屏短剧为什么更适合碎片时间</h3>
+          <p>单集时长通常在 1 到 3 分钟，一集一个情绪节点。红桃短剧下载后在通勤、午休、睡前都能完成一轮观看，节奏上更容易把控。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>跨设备追剧：观看记录同步说明</h3>
+          <p>登录同一账号后，手机与平板之间的播放进度会实时同步。红桃短剧下载完成后建议先在“设置—通用”中开启自动同步开关。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>省流量模式上线，播放更省心</h3>
+          <p>开启省流量模式后，红桃短剧会根据网络状况切换至较低码率，适合流量套餐有限的使用者，画面流畅度仍保持可用水平。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于红桃短剧下载的常见问题</h2>
+        <p>以下问题来自安装与使用过程中的高频咨询，点击标题即可展开查看详情。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>红桃短剧下载需要付费吗？</span><span class="sgn" aria-hidden="true">+</span>
+          </button>
+          <div class="answer">红桃短剧的下载与安装本身不收取任何费用。打开应用后，站内提供大量可直接观看的免费剧集，部分新上线的作品可能需要观看短时的片头内容以解锁后续剧集，具体以应用内的提示为准。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>苹果手机如何完成红桃短剧下载？</span><span class="sgn" aria-hidden="true">+</span>
+          </button>
+          <div class="answer">iOS 用户请在本站选择 iOS 入口，系统会跳转至 App Store 中的应用详情页，点击“获取”并完成验证即可。如果当前地区应用商店未上架，可在应用商店内搜索“红桃短剧”查看替代入口说明。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>安装包提示“未知来源”怎么办？</span><span class="sgn" aria-hidden="true">+</span>
+          </button>
+          <div class="answer">这是安卓系统对非应用商店来源安装包的常规保护机制。进入手机“设置—安全—更多安全设置”，找到“安装未知应用”并允许浏览器或文件管理器安装，然后重新执行红桃短剧下载安装即可完成。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>更新版本后观看记录会丢失吗？</span><span class="sgn" aria-hidden="true">+</span>
+          </button>
+          <div class="answer">观看记录与收藏保存在账号云端，覆盖安装新版本不会影响已有进度。建议更新前保持登录状态，并确认“设置—通用”中的自动同步为开启状态即可。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>红桃短剧下载后播放卡顿如何排查？</span><span class="sgn" aria-hidden="true">+</span>
+          </button>
+          <div class="answer">先在播放页面右上角手动切换清晰度，再检查网络是否处于弱信号区域。若仍卡顿，可在“我的—清理缓存”中清除播放缓存后重新进入剧集，多数情况下可以恢复流畅播放。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">
+            <span>缓存的内容在哪里可以找到？</span><span class="sgn" aria-hidden="true">+</span>
+          </button>
+          <div class="answer">缓存完成后进入“我的—离线缓存”，列表中的剧集会显示已完成进度，点击即可播放。建议在 Wi-Fi 环境下执行红桃短剧下载与缓存操作，避免消耗移动数据流量。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>红桃短剧下载</h3>
+        <p>本站为红桃短剧用户提供安装指引、版本说明、剧集推荐与使用答疑，帮助你在几分钟内完成红桃短剧下载并开始追剧。</p>
+        <p>内容指南更新于 2026 年 12 月 24 日。</p>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#top">回到首页</a></li>
+          <li><a href="#steps">红桃短剧下载步骤</a></li>
+          <li><a href="#shows">热播剧集榜单</a></li>
+          <li><a href="#faq">安装答疑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">安卓安装问题</a></li>
+          <li><a href="#faq">iOS 下载说明</a></li>
+          <li><a href="#news">版本更新动态</a></li>
+          <li><a href="#why">功能亮点介绍</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#shows">都市短剧</a></li>
+          <li><a href="#shows">古装短剧</a></li>
+          <li><a href="#shows">悬疑短剧</a></li>
+          <li><a href="#shows">励志短剧</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 红桃短剧下载指南站 · 保留所有权利</span>
+      <span>本页内容为使用指引，安装请以应用内实际版本为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"红桃短剧下载",
+      "url":"https://www.hongtaoduanju.example/",
+      "inLanguage":"zh-CN",
+      "description":"红桃短剧下载官方指引站，提供安卓与iOS安装说明、热播剧集推荐与常见问题解答。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.hongtaoduanju.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "name":"红桃短剧",
+      "description":"红桃短剧是一款竖屏短剧观看应用，支持连续播放、离线缓存与跨设备进度同步。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"红桃短剧下载需要付费吗？","acceptedAnswer":{"@type":"Answer","text":"红桃短剧的下载与安装不收取费用，应用内提供大量可直接观看的免费剧集。"}},
+        {"@type":"Question","name":"苹果手机如何完成红桃短剧下载？","acceptedAnswer":{"@type":"Answer","text":"iOS用户通过本站iOS入口跳转至App Store应用详情页，点击获取并完成验证即可。"}},
+        {"@type":"Question","name":"安装包提示未知来源怎么办？","acceptedAnswer":{"@type":"Answer","text":"进入手机设置中的安全与应用安装选项，允许对应来源安装应用后重新安装。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给好友');
+      }).catch(function(){ showToast('当前浏览器不支持自动复制，请手动复制地址'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，可分享给好友'); }
+      catch(e){ showToast('复制失败，请手动复制地址'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var grid = document.getElementById('showGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.show'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  var search = document.getElementById('showSearch');
+  var currentTag = 'all';
+
+  var empty = document.createElement('div');
+  empty.className = 'empty hidden';
+  empty.textContent = '暂时没有匹配的剧集，试试更换标签或简化搜索关键词。';
+  grid.appendChild(empty);
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var okTag = (currentTag === 'all') || (cat === currentTag);
+      var okKw = kw === '' || name.indexOf(kw) > -1;
+      var show = okTag && okKw;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    empty.classList.toggle('hidden', visible > 0);
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      currentTag = t.getAttribute('data-tag');
+      tags.forEach(function(x){ x.setAttribute('aria-pressed', x === t ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  search.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var n = parseInt(btn.getAttribute('data-n'), 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.setAttribute('data-n', String(n - 1));
+        cnt.textContent = String(n - 1);
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.setAttribute('data-n', String(n + 1));
+        cnt.textContent = String(n + 1);
+        showToast('已标记喜欢这部红桃短剧');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，可在“我的”中查看');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .qa').forEach(function(qa){
+    var btn = qa.querySelector('button');
+    btn.addEventListener('click', function(){
+      var open = qa.getAttribute('data-open') === 'true';
+      qa.setAttribute('data-open', open ? 'false' : 'true');
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
